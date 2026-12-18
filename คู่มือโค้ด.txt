@@ -1,0 +1,14 @@
+อธิบายโครงสร้างหลัก
+1. import pgzrun: เรียกใช้ Pygame Zero
+2. WIDTH / HEIGHT: กำหนดขนาดหน้าต่างเกม
+3. Actor('moneybot'): โหลดตัวละครจาก images/moneybot.png
+4. Actor('coin'): โหลดเหรียญจาก images/coin.png
+5. update(dt): เคลื่อนตัวละคร เหรียญ และตรวจสอบการชน
+6. player.colliderect(coin): ถ้าชนกันให้เพิ่มคะแนน
+7. draw(): วาดฉาก คะแนน พลังชีวิต และหน้าเมนู
+8. pgzrun.go(): เริ่ม Game Loop
+
+สามารถแก้ความยากได้ใน main.py:
+- lives = 3 ใน start_game(): จำนวนชีวิตเริ่มต้น
+- 430 * dt ใน update(): ความเร็วตัวละคร
+- ค่า 175 และ 255 ใน new_coin(): ความเร็วเหรียญเริ่มต้น
